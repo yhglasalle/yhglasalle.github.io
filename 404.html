@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Clio</title>
+<script>
+var p = location.pathname.replace(/^\/(clio|enquete-regimes-totalitaires|enquete-cites-grecques|mystere-en-egypte)(\/|$)/, function(m, r) {
+  return r === 'clio' ? '/' : '/' + r + '/';
+});
+location.replace('https://clio-histoire.pages.dev' + p + location.search + location.hash);
+</script></head><body><p>Redirection vers <a href="https://clio-histoire.pages.dev/">Clio</a>…</p></body></html>
